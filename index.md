@@ -19,7 +19,7 @@ There are no category folders by design; these tables are how you slice the cata
 | [Bright Sky](./APIs/brightsky.md) | Germany | Global | No key (anonymous, free) | Free | forecast, observations, radar, alerts, solar |
 | [CustomWeather](./APIs/customweather.md) | Mill Valley, California, USA | Global | Self-serve / sales contact | Paid | current, forecast, marine, severe, map tiles |
 | [DTN](./APIs/dtn.md) | Bloomington, Minnesota, USA (TBG AG, Zurich) | Global | Sales contact | Custom | forecast, observations, lightning, radar, tropical, renewables |
-| [Foreca](./APIs/foreca.md) | Espoo, Finland | Global | Free trial / list pricing / sales contact | Paid | forecast, maps, air quality, marine, warnings |
+| [Foreca](./APIs/foreca.md) | Espoo, Finland | Global | Instant self-serve / sales contact | Freemium | forecast, maps, air quality, marine, warnings |
 | [Frogcast](./APIs/frogcast.md) | Le Bourget-du-Lac, Savoie, France | Global | Instant self-serve | Paid | forecast, polygon, historical, probabilistic |
 | [Google Weather API](./APIs/google-weather.md) | Mountain View, California, USA | Multi-country | Instant self-serve / sales contact | Freemium | current, forecast, history, alerts, map tiles |
 | [GribStream](./APIs/gribstream.md) | Not disclosed | Global | Instant self-serve / sales contact | Freemium | model data, forecast archive, reanalysis actuals, ensembles |
@@ -47,7 +47,7 @@ There are no category folders by design; these tables are how you slice the cata
 | [WillyWeather](./APIs/willyweather.md) | Bondi Junction, New South Wales, Australia | Single-country | Instant self-serve / sales contact | Freemium | forecast, observations, tides, swell, warnings, maps |
 | [Windy API](./APIs/windy.md) | Prague, Czech Republic | Global | Instant self-serve / by agreement | Freemium | point forecast, map tiles, webcams |
 | [WorldWeatherOnline](./APIs/worldweatheronline.md) | London, UK | Global | Instant self-serve / sales contact | Freemium | current, forecast, historical, marine, ski |
-| [Xweather](./APIs/xweather.md) | Eden Prairie, Minnesota, USA (Vaisala, Finland) | Global | Instant self-serve | Paid | conditions, forecast, lightning, hail, road weather |
+| [Xweather](./APIs/xweather.md) | Eden Prairie, Minnesota, USA (Vaisala, Finland) | Global | Instant self-serve / sales contact | Freemium | conditions, forecast, lightning, hail, road weather |
 
 ---
 
