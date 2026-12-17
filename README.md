@@ -47,7 +47,7 @@ This is deliberate. The obvious category splits all overlap. Several national me
 
 Browsing by a slice — the non-American ones, the free ones, the national services — is handled by an index rather than by folders:
 
-- [`INDEX.md`](./INDEX.md) — a single scannable table of every provider (name, where it's based, access model, pricing model, coverage), so the whole catalog can be taken in at a glance or narrowed with a quick text search
+- [`index.md`](./index.md) — a single scannable table of every provider (name, where it's based, access model, pricing model, coverage), so the whole catalog can be taken in at a glance or narrowed with a quick text search
 
 Each entry describes:
 - what the service is and who it's for
