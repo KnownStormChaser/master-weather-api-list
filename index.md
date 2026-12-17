@@ -23,7 +23,7 @@ There are no category folders by design; these tables are how you slice the cata
 | [Frogcast](./APIs/frogcast.md) | Le Bourget-du-Lac, Savoie, France | Global | Instant self-serve | Paid | forecast, polygon, historical, probabilistic |
 | [Google Weather API](./APIs/google-weather.md) | Mountain View, California, USA | Multi-country | Instant self-serve / sales contact | Freemium | current, forecast, history, alerts, map tiles |
 | [GribStream](./APIs/gribstream.md) | Not disclosed | Global | Instant self-serve / sales contact | Freemium | model data, forecast archive, reanalysis actuals, ensembles |
-| [Infoplaza](./APIs/infoplaza.md) | Houten, Utrecht, Netherlands | Global | Free self-serve / sales contact | Freemium | forecast, minute precip, climate |
+| [Infoplaza](./APIs/infoplaza.md) | Houten, Utrecht, Netherlands | Global | Instant self-serve / sales contact | Freemium | forecast, model data, marine, warnings (Europe), observations, maps |
 | [meteoblue](./APIs/meteoblue.md) | Basel, Switzerland | Global | Free self-serve / sales contact | Freemium | forecast, historical, maps, climate, warnings |
 | [Meteomatics](./APIs/meteomatics.md) | St. Gallen, Switzerland | Global | Sales contact (trial available) | Custom | forecast, historical, marine, air quality, climate |
 | [Meteosource](./APIs/meteosource.md) | Czech Republic | Global | Instant self-serve / sales contact | Freemium | current, forecast, historical, air quality, maritime |
