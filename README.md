@@ -56,6 +56,7 @@ Each entry describes:
 - how you get access, and the pricing model
 - free tier, rate limits, and output formats where published
 - geographic strengths and notable limitations
+- whether it has an official MCP server for use with AI assistants, where that's been checked
 
 New entries should start from the template in [`templates/`](./templates/).
 

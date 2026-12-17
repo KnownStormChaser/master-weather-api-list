@@ -12,5 +12,6 @@ Global weather data APIs from one of the best-known forecasters, spanning curren
 - **Output formats:** JSON (default, UTF-8); select APIs also support GeoJSON and CSV
 - **Geographic strength:** global
 - **Notable limitations:** Core Weather and MinuteCast™ are billed as separate packages; Starter plan is restricted to personal/non-commercial use; no historical forecasts, and Daily Climate data is Enterprise-only (1-year minimum contract); usage over plan limits incurs CPM overage charges; attribution/branding requirements apply per AccuWeather's brand guidelines
+- **MCP server:** official, hosted — `https://dataservice.accuweather.com/mcp`; same API key as the REST API (bearer token or `apikey` query parameter), but only on the free trial and Elite plans; each tool call counts as one Core Weather call; MinuteCast™ and lightning are not included; [setup](https://developer.accuweather.com/documentation/weather-mcp-server) (checked 2026-12)
 - **Docs:** https://developer.accuweather.com/
 - **Last verified:** 2026-06

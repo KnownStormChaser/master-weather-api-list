@@ -13,5 +13,6 @@ AI-driven weather data API from Tomorrow.io (legal entity The Tomorrow Companies
 - **Geographic strength:** global, hyperlocal high-resolution
 - **Notable limitations:** Enterprise pricing isn't public (sales contact required); the free plan is API-only and limited (5-day forecast, 24h history, core layers, 1 monitored location/1 alert); premium layers and the 14-day forecast require Enterprise; commercial/scaling use is routed to sales
 - **Built on:** Tomorrow.io's proprietary modeling (including its CBAM model), blending traditional data sources, AI/ML, and data from its own weather-sensing satellite constellation
+- **MCP server:** two official, hosted servers — weather data at `https://api.tomorrow.io/v4/tomorrow-weather/mcp` using your API key (`X-Api-Key` header) ([setup](https://docs.tomorrow.io/reference/mcp)), and interactive weather, air quality, pollen, and wildfire-risk widgets at `https://api.tomorrow.io/v4/weather-intelligence/mcp` with no account or key ([setup](https://docs.tomorrow.io/reference/mcp-app)) (checked 2026-12)
 - **Docs:** https://docs.tomorrow.io/reference/welcome
 - **Last verified:** 2026-06

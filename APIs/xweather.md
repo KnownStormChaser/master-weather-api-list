@@ -13,5 +13,6 @@ Global weather API from Xweather (formerly AerisWeather, now a Vaisala brand), b
 - **Geographic strength:** global; road weather is limited to the US, Southern Canada, Europe, and Japan
 - **Notable limitations:** pricing structure differs by region (pay-as-you-go is US/Canada only); pay-as-you-go has no spending cap; access multipliers on premium datasets shrink the free allotment quickly (15,000 accesses is 1,500 lightning calls, or 100 MapsGL sessions) and make quota estimation less predictable; whether the free tier permits commercial use isn't stated on the pricing pages; support beyond Basic is a paid add-on
 - **Built on:** blends global/regional sources (NOAA, UK Met Office, DWD, JMA, AirNow, Copernicus, and others) with Xweather's proprietary Xcast AI modeling; lightning comes from Vaisala's proprietary global lightning detection network
+- **MCP server:** official, hosted — `https://mcp.api.xweather.com/mcp`; OAuth sign-in or Xweather API credentials; available tools depend on your subscription; [setup](https://www.xweather.com/docs/mcp-server) (checked 2026-12)
 - **Docs:** https://www.xweather.com/docs/weather-api
 - **Last verified:** 2026-12
