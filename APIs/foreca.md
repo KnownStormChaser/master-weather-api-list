@@ -12,5 +12,6 @@ Global weather API from Finnish forecaster Foreca, bundling point forecasts, wea
 - **Output formats:** JSON for data endpoints; map tiles as 256×256 PNG (wind layer as SVG)
 - **Geographic strength:** global point forecasts; especially strong European radar/map coverage (plus regional radars for North America, parts of Asia, Australia, and others); pollen is Europe-only
 - **Notable limitations:** the Freemium plan is non-commercial only, excludes weather maps, and deactivates after 30 days idle — commercial use requires a paid plan; overage billing is on by default on paid plans; many data types are package- or option-gated (marine from Cumulus up; warnings/pollen/hurricane/climate only on Cirrus+; history, notifications, ski, energy, agriculture, and bounding-box lightning are paid add-ons); pricing is in EUR; Nimbus pricing isn't public; attribution required (must display the Foreca logo or name, plus third-party source attributions on certain layers — e.g. Copernicus CAMS, national met services, EUMETSAT/NOAA)
+- **MCP server:** none published (checked 2026-12)
 - **Docs:** https://developer.foreca.com/
 - **Last verified:** 2026-12
