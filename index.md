@@ -28,9 +28,9 @@ There are no category folders by design; these tables are how you slice the cata
 | [Meteomatics](./APIs/meteomatics.md) | St. Gallen, Switzerland | Global | Sales contact (trial available) | Custom | forecast, historical, marine, air quality, climate |
 | [Meteosource](./APIs/meteosource.md) | Czech Republic | Global | Instant self-serve / sales contact | Freemium | current, forecast, historical, air quality, maritime |
 | [Open-Meteo](./APIs/open-meteo.md) | Bürglen, Switzerland | Global | No key (free) / self-serve (paid) | Freemium | forecast, historical, marine, air quality |
-| [OpenWeather](./APIs/openweather.md) | London, UK | Global | Instant self-serve | Freemium | current, forecast, historical, air quality, maps |
+| [OpenWeather](./APIs/openweather.md) | London, UK | Global | Instant self-serve / sales contact | Freemium | current, forecast, historical, air quality, maps |
 | [Pelmorex Weather Source](./APIs/pelmorex-weather-source.md) | Oakville, Ontario, Canada | Global | Free self-serve / sales contact | Freemium | forecast, historical, air quality, alerts, nowcast |
-| [Pirate Weather](./APIs/pirate-weather.md) | Ontario, Canada | Global | Instant self-serve | Freemium | forecast, minute precip, alerts (US), historical |
+| [Pirate Weather](./APIs/pirate-weather.md) | Ontario, Canada | Global | Instant self-serve | Freemium | forecast, minute precip, alerts, air quality, historical |
 | [QWeather](./APIs/qweather.md) | Beijing, China | Global | Instant self-serve / sales contact | Freemium | current, forecast, warnings, air quality, tides, solar |
 | [Rainbow Weather](./APIs/rainbow-weather.md) | Warsaw, Poland (Weather Forecast Technologies Ltd, Cyprus) | Global | Instant self-serve / sales contact | Freemium | precipitation nowcast, map tiles, forecast |
 | [Solcast](./APIs/solcast.md) | Sydney, Australia (DNV, Norway) | Global | Free self-serve / sales contact | Custom | irradiance, PV power, forecast, live, historical, TMY |
