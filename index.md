@@ -57,8 +57,12 @@ Official met offices and public-service providers. Most are free or low-cost, go
 
 | Provider | Based in | Scope | Access | Pricing | Data types |
 |---|---|---|---|---|---|
+| [DMI (Open Data)](./APIs/dmi.md) | Copenhagen, Denmark | Multi-country | No key (anonymous, free) | Free | model forecast, ensemble, waves, storm surge |
 | [Environment and Climate Change Canada (MSC GeoMet)](./APIs/eccc-geomet.md) | Gatineau, Quebec, Canada (CMC in Dorval) | Single-country | No key (anonymous, free) | Free | forecast, alerts, observations, radar, climate, hydrometric, air quality |
+| [FMI (Open Data)](./APIs/fmi.md) | Helsinki, Finland | Multi-country | No key (anonymous, free) | Free | point forecast, model data, air quality, observations, warnings |
+| [GeoSphere Austria (Dataset API)](./APIs/geosphere-austria.md) | Vienna, Austria | Multi-country | No key (anonymous, free) | Free | forecast, nowcast, ensemble, air quality, observations, historical grids |
 | [LVĢMC (Latvian Environment, Geology and Meteorology Centre)](./APIs/lvgmc.md) | Riga, Latvia | Single-country | No key (anonymous, free) | Free | forecast, observations, lightning, warnings, hydrological forecast |
+| [Met Éireann (Open Data)](./APIs/met-eireann.md) | Dublin, Ireland | Multi-country | No key (anonymous, free) | Free | point forecast |
 | [MET Norway (Yr)](./APIs/met-norway.md) | Oslo, Norway | Global | No key (User-Agent required) | Free | forecast, nowcast, marine, sunrise/sunset |
 | [Met Office (Weather DataHub)](./APIs/met-office.md) | Exeter, Devon, UK | Global | Instant self-serve | Freemium | site-specific forecast, observations, model data (GRIB2), map images |
 | [Meteo.lt (LHMT)](./APIs/meteo-lt.md) | Vilnius, Lithuania | Single-country | No key (anonymous, free) | Free | forecast, observations, hydrological |
